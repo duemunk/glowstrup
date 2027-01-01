@@ -4,19 +4,59 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Glowstrup</title>
-  <meta name="description" content="Et non-partisk initiativ fra borgere, der arbejder for at gøre Glostrup til et bedre sted at bo.">
+  <meta name="description" content="Et borgerinitiativ for et bedre Glostrup.">
+  <meta property="og:title" content="Glowstrup">
+  <meta property="og:description" content="Et borgerinitiativ for et bedre Glostrup.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://glowstrup.dk/">
+  <meta property="og:image" content="https://glowstrup.dk/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="da_DK">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta name="theme-color" content="#e3eaea" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#07181f" media="(prefers-color-scheme: dark)">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@700&family=Literata:wght@400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@700;800&family=Literata:wght@400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <main>
-    <h1>Glowstrup</h1>
-    <p class="note">Side under opbygning.</p>
-    <footer class="disclaimer">
-      <p>Denne side er uofficiel og ikke tilknyttet Glostrup Kommune.</p>
+  <main class="page">
+    <div class="intro">
+      <h1><span class="visually-hidden">Glowstrup</span><span class="wordmark" aria-hidden="true">Gl<span class="lamp"></span>wstrup</span></h1>
+      <p class="lead">Et borgerinitiativ for et bedre Glostrup.</p>
+    </div>
+    <picture class="map">
+      <source srcset="images/glostrup-dark.svg" media="(prefers-color-scheme: dark)">
+      <img src="images/glostrup-light.svg" width="779" height="1072" alt="Kort over Glostrups veje">
+    </picture>
+    <ul class="projects">
+      <li>
+        <div class="project">
+          <img src="images/historiske-kort.svg" width="132" height="132" alt="">
+          <span><strong>Historiske kort</strong><span>Glostrup, 1720–2006</span></span>
+        </div>
+      </li>
+      <li>
+        <a class="project" href="https://duemunk.github.io/nordvang-ejby/">
+          <img src="images/skolesager.svg" width="132" height="132" alt="">
+          <span><strong>Skolesager i Glostrup</strong><span>Hvad er på vej, og hvad er besluttet.</span></span>
+        </a>
+      </li>
+      <li>
+        <a class="project" href="https://duemunk.github.io/glostrup-trafik/">
+          <img src="images/trafik.svg" width="132" height="132" alt="">
+          <span><strong>Glostrup trafik</strong><span>Vejregler, ambitioner og beslutninger for veje og kryds i Glostrup.</span></span>
+        </a>
+      </li>
+    </ul>
+    <footer>
+      <p>Side under opbygning</p>
+      <p>Denne side er uofficiel og ikke tilknyttet Glostrup Kommune</p>
+      <p>Kortdata © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a></p>
     </footer>
   </main>
 </body>

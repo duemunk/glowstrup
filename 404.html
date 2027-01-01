@@ -4,18 +4,28 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Siden findes ikke – Et bedre Glostrup</title>
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#e3eaea" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#07181f" media="(prefers-color-scheme: dark)">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@700&family=Literata:wght@400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@700;800&family=Literata:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
-  <main>
-    <h1>Siden findes ikke</h1>
-    <p class="tagline">Tilbage til <a href="index.html">forsiden</a>.</p>
-    <footer class="disclaimer">
-      <p>Denne side er uofficiel og ikke tilknyttet Glostrup Kommune.</p>
+  <main class="page not-found">
+    <div class="intro">
+      <h1>Siden findes ikke</h1>
+      <p class="lead">Tilbage til <a href="/">forsiden</a>.</p>
+    </div>
+    <picture class="map">
+      <source srcset="/images/glostrup-dark.svg" media="(prefers-color-scheme: dark)">
+      <img src="/images/glostrup-light.svg" width="779" height="1072" alt="Kort over Glostrups veje">
+    </picture>
+    <footer>
+      <p>Denne side er uofficiel og ikke tilknyttet Glostrup Kommune</p>
+      <p>Kortdata © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a></p>
     </footer>
   </main>
 </body>
