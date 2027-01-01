@@ -7,6 +7,7 @@
   --lamp: #ffd23f;
   --halo: 255 198 43;
   --halo-strength: 0.6;
+  --ring: 143px;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -18,6 +19,7 @@
     --lamp: #ffb52e;
     --halo: 255 181 46;
     --halo-strength: 1;
+    --ring: 131px;
   }
 }
 
@@ -72,28 +74,32 @@ h1 {
 }
 
 .wordmark {
-  white-space: nowrap;
+  display: block;
+  position: relative;
 }
 
-.lamp {
-  display: inline-block;
-  position: relative;
-  width: 0.585em;
-  height: 0.585em;
-  margin: 0 0.015em 0 0.025em;
-  border: 0.138em solid var(--ink);
-  border-radius: 50%;
-  background: var(--lamp);
-  vertical-align: -0.018em;
+.wordmark svg {
+  display: block;
+  width: 4.646em;
+  height: 0.95em;
+  overflow: visible;
+  fill: var(--ink);
+}
+
+/* The ring is heavier on light, where the yellow eats into it, and lighter on dark. */
+.wordmark .lamp {
+  r: calc((574px - var(--ring)) / 2);
+  fill: var(--lamp);
+  stroke: var(--ink);
+  stroke-width: var(--ring);
 }
 
 /* The halo follows an eased curve down to zero, so no edge or banding shows. */
-.lamp::before {
-  content: "";
+.halo {
   position: absolute;
   z-index: -1;
-  top: 50%;
-  left: 50%;
+  top: 0.588em;
+  left: 1.244em;
   width: 2.7em;
   height: 2.7em;
   transform: translate(-50%, -50%);
